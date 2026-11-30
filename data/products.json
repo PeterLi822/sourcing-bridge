@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-25T06:16:02",
- "data_date": "2026-11-25",
+ "generated_at": "2026-11-30T05:42:59",
+ "data_date": "2026-11-30",
  "source": "CJ Dropshipping API v2 — freight quotes China to Canada",
  "note": "Seed dataset for v1 launch. Daily refresh begins once CJ API automation is live.",
  "products": [
@@ -17,11 +17,11 @@
    "image": "https://cf.cjdropshipping.com/83a8a86f-6c39-4daf-9be2-49543359e90a.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.89,
+    "price_usd": 5.01,
     "aging_days": "7-15"
    },
    "freight_options_count": 10,
-   "landed_ca_usd": 5.14,
+   "landed_ca_usd": 5.26,
    "listed_count": 10671
   },
   {
@@ -37,11 +37,11 @@
    "image": "https://cf.cjdropshipping.com/15139872/1358180070478.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 3.96,
+    "price_usd": 4.0,
     "aging_days": "7-15"
    },
    "freight_options_count": 10,
-   "landed_ca_usd": 4.62,
+   "landed_ca_usd": 4.66,
    "listed_count": 8975
   },
   {
@@ -77,11 +77,11 @@
    "image": "https://cf.cjdropshipping.com/20180816/1203153780557.png",
    "freight_ca": {
     "carrier": "CJPacket Sensitive Pro+",
-    "price_usd": 6.04,
+    "price_usd": 6.08,
     "aging_days": "6-11"
    },
    "freight_options_count": 5,
-   "landed_ca_usd": 6.82,
+   "landed_ca_usd": 6.86,
    "listed_count": 7893
   },
   {
@@ -97,11 +97,11 @@
    "image": "https://cf.cjdropshipping.com/2ba4d6fc-e99b-4c0e-ace1-4e202ac5164e.jpg",
    "freight_ca": {
     "carrier": "CJPacket Sensitive Pro+",
-    "price_usd": 6.73,
+    "price_usd": 6.84,
     "aging_days": "6-11"
    },
    "freight_options_count": 5,
-   "landed_ca_usd": 11.76,
+   "landed_ca_usd": 11.87,
    "listed_count": 6274
   },
   {
@@ -117,11 +117,11 @@
    "image": "https://cf.cjdropshipping.com/4f64e028-2787-42df-b098-83ee5e334172.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 3.71,
+    "price_usd": 3.74,
     "aging_days": "7-15"
    },
    "freight_options_count": 10,
-   "landed_ca_usd": 4.45,
+   "landed_ca_usd": 4.48,
    "listed_count": 6117
   },
   {
@@ -157,11 +157,11 @@
    "image": "https://cf.cjdropshipping.com/bb7646d3-45c7-4f83-9aa5-8075ec8264c1.png",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 3.74,
+    "price_usd": 3.76,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 4.25,
+   "landed_ca_usd": 4.27,
    "listed_count": 3782
   },
   {
@@ -197,11 +197,11 @@
    "image": "https://cf.cjdropshipping.com/20200513/1557237117732.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.07,
+    "price_usd": 4.12,
     "aging_days": "7-15"
    },
    "freight_options_count": 10,
-   "landed_ca_usd": 5.18,
+   "landed_ca_usd": 5.23,
    "listed_count": 3263
   },
   {
@@ -217,11 +217,11 @@
    "image": "https://cf.cjdropshipping.com/6dee77a4-330a-404a-840e-72826843e4c7.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.23,
+    "price_usd": 4.29,
     "aging_days": "7-15"
    },
    "freight_options_count": 10,
-   "landed_ca_usd": 5.92,
+   "landed_ca_usd": 5.98,
    "listed_count": null
   },
   {
@@ -237,11 +237,11 @@
    "image": "https://cf.cjdropshipping.com/57b3f163-0288-4ab3-8905-b71312acd357.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.66,
+    "price_usd": 4.76,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 11.07,
+   "landed_ca_usd": 11.17,
    "listed_count": null
   },
   {
@@ -257,11 +257,11 @@
    "image": "https://oss-cf.cjdropshipping.com/product/2026/04/10/07/01f6a371-3adc-49a6-aeb7-717c7637d130.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.02,
+    "price_usd": 4.07,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 5.78,
+   "landed_ca_usd": 5.83,
    "listed_count": null
   },
   {
@@ -277,11 +277,11 @@
    "image": "https://oss-cf.cjdropshipping.com/product/2026/07/31/09/f50ae844-de82-4c31-803c-0f0e78d39976.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 3.96,
+    "price_usd": 4.0,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 5.79,
+   "landed_ca_usd": 5.83,
    "listed_count": null
   },
   {
@@ -357,11 +357,11 @@
    "image": "https://cf.cjdropshipping.com/a9383c6e-68d7-442a-9795-a24157be37a2.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 5.7,
+    "price_usd": 5.88,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 8.68,
+   "landed_ca_usd": 8.86,
    "listed_count": null
   },
   {
@@ -377,11 +377,11 @@
    "image": "https://cf.cjdropshipping.com/quick/product/7758a682-2093-4938-a9b1-c26d033d6835.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.31,
+    "price_usd": 4.37,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 6.94,
+   "landed_ca_usd": 7.0,
    "listed_count": null
   },
   {
@@ -397,11 +397,11 @@
    "image": "https://cf.cjdropshipping.com/1622857578672.jpg",
    "freight_ca": {
     "carrier": "CJPacket JYSP Sensitive",
-    "price_usd": 4.13,
+    "price_usd": 4.19,
     "aging_days": "7-15"
    },
    "freight_options_count": 16,
-   "landed_ca_usd": 5.46,
+   "landed_ca_usd": 5.52,
    "listed_count": null
   }
  ]
